@@ -1,0 +1,27 @@
+module IO_Shifter(inputs, clk, reset, out);
+
+input[31:0] inputs;
+output reg out;
+input reset;
+input clk;
+
+reg[31:0] shifter;
+
+always @(negedge clk)
+begin
+	
+	if(reset == 'b0)
+	begin
+		shifter[31:0] <= inputs[31:0];
+		out <= inputs[0];
+	end
+	
+	if(reset == 'b1)
+	begin
+		shifter[30:0] <= shifter[31:1];
+		shifter[31] <= 'b0;
+		out <= shifter[1];
+	end
+end
+
+endmodule
