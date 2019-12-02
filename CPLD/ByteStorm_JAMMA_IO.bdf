@@ -57,7 +57,7 @@ refer to the applicable agreement for further details.
 	(input)
 	(rect 88 144 256 160)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
-	(text "Control[31..0]" (rect 5 0 70 17)(font "Intel Clear" ))
+	(text "Control[31..0]" (rect 5 0 69 17)(font "Intel Clear" ))
 	(pt 168 8)
 	(drawing
 		(line (pt 84 12)(pt 109 12))
@@ -74,7 +74,7 @@ refer to the applicable agreement for further details.
 	(input)
 	(rect 88 208 256 224)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
-	(text "OutCtrl" (rect 5 0 41 12)(font "Arial" ))
+	(text "OutCtrl" (rect 5 0 40 12)(font "Arial" ))
 	(pt 168 8)
 	(drawing
 		(line (pt 84 12)(pt 109 12))
@@ -85,12 +85,13 @@ refer to the applicable agreement for further details.
 		(line (pt 109 12)(pt 113 8))
 	)
 	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+	(annotation_block (location)(rect 40 224 88 248))
 )
 (pin
 	(input)
 	(rect 88 160 256 176)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
-	(text "DIP[23..0]" (rect 5 0 52 17)(font "Intel Clear" ))
+	(text "DIP[31..0]" (rect 5 0 52 17)(font "Intel Clear" ))
 	(pt 168 8)
 	(drawing
 		(line (pt 84 12)(pt 109 12))
@@ -141,7 +142,7 @@ refer to the applicable agreement for further details.
 	(output)
 	(rect 600 176 776 192)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
-	(text "Out[7..0]" (rect 90 0 133 12)(font "Arial" ))
+	(text "Out[9..0]" (rect 90 0 133 12)(font "Arial" ))
 	(pt 0 8)
 	(drawing
 		(line (pt 0 8)(pt 52 8))
@@ -152,6 +153,7 @@ refer to the applicable agreement for further details.
 		(line (pt 82 8)(pt 78 12))
 		(line (pt 78 12)(pt 82 8))
 	)
+	(annotation_block (location)(rect 776 192 832 216))
 )
 (symbol
 	(rect 344 120 576 264)
@@ -167,8 +169,8 @@ refer to the applicable agreement for further details.
 	(port
 		(pt 0 48)
 		(input)
-		(text "DIP_Inputs[23..0]" (rect 0 0 87 12)(font "Arial" ))
-		(text "DIP_Inputs[23..0]" (rect 21 43 108 55)(font "Arial" ))
+		(text "DIP_Inputs[31..0]" (rect 0 0 87 12)(font "Arial" ))
+		(text "DIP_Inputs[31..0]" (rect 21 43 108 55)(font "Arial" ))
 		(line (pt 0 48)(pt 16 48)(line_width 3))
 	)
 	(port
@@ -209,8 +211,8 @@ refer to the applicable agreement for further details.
 	(port
 		(pt 232 64)
 		(output)
-		(text "Outputs[7..0]" (rect 0 0 64 12)(font "Arial" ))
-		(text "Outputs[7..0]" (rect 157 59 211 71)(font "Arial" ))
+		(text "Outputs[9..0]" (rect 0 0 64 12)(font "Arial" ))
+		(text "Outputs[9..0]" (rect 157 59 211 71)(font "Arial" ))
 		(line (pt 232 64)(pt 216 64)(line_width 3))
 	)
 	(drawing
